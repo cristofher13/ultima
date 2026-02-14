@@ -1,0 +1,105 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================= BODY ================= */
+body {
+  height: 100vh;
+  background: #f3e0c7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+  font-family: 'Brush Script MT', cursive;
+}
+
+/* ================= CONTENEDOR ================= */
+.container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ================= BOTÓN MÚSICA ================= */
+.music-btn {
+  margin-bottom: 30px;
+  background: #ff4d6d;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.music-btn:hover {
+  transform: scale(1.05);
+}
+
+/* ================= SOBRE ================= */
+.valentines-day {
+  position: relative;
+}
+
+/* ================= CARTA ================= */
+#card {
+  position: relative;
+  width: 800px;
+  height: 500px;
+  display: flex;
+  transform-style: preserve-3d;
+}
+
+/* ================= LADOS ================= */
+.side {
+  width: 50%;
+  height: 100%;
+  padding: 40px;
+  background: #ffffff;
+}
+
+/* LADO IZQUIERDO */
+.side.one {
+  background: #f8c8dc;
+  transform: skewY(10deg);
+}
+
+/* LADO DERECHO */
+.side.two {
+  background: #ffffff;
+  transform: skewY(-10deg);
+  overflow-y: auto;
+}
+
+/* ================= TEXTO ================= */
+.side.two p {
+  font-size: 22px;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ================= RESPONSIVE ================= */
+/* Mantiene diseño PC pero más pequeño en celular */
+@media screen and (max-width: 600px) {
+
+  body {
+    overflow-x: hidden;
+  }
+
+  #card {
+    transform: scale(0.55);
+    transform-origin: center;
+  }
+
+  .valentines-day {
+    transform: scale(0.85);
+    transform-origin: top center;
+  }
+
+}
